@@ -13,7 +13,7 @@ The system follows a clean Separation of Concerns architecture (Models, DataStru
 3. Smart Emergency Triage (Priority Queue): Dynamically orders incoming ER patients by medical severity rather than arrival time (FIFO), ensuring critical cases are treated first.
 4. Bidirectional Patient Records (Doubly Linked List): Enables seamless forward/backward (Next / Previous) navigation and dynamic insertion/deletion of patient profiles.
 5. Clinical Action Audit & Safety (Stack - LIFO): Logs prescriptions and lab orders in real time, providing an instant O(1) Undo (Pop) mechanism to prevent medication errors.
-6. Pharmacy Inventory Indexing (Binary Search Tree): Organizes medications by unique codes using recursive insertion, \(O(\log n)\) binary search, and In-Order Traversal for sorted retrieval.
+6. Pharmacy Inventory Indexing (Binary Search Tree): Organizes medications by unique codes using recursive insertion, O(log n) binary search, and In-Order Traversal for sorted retrieval.
 
 📊 Data Structures & Complexity Analysis
 
@@ -28,30 +28,53 @@ Patient Records
 Clinical Actions
 	Stack (ActionStack)	LIFO pointer-based nodes (top)	Push, Pop (Undo), Peek	O(1) / O(1)
 Pharmacy Stock
-	Binary Search Tree (PharmacyBST)	Recursive Left/Right child nodes	Insert, Search / InOrderTraversal	\(O(\log n)\) / O(n)
+	Binary Search Tree (PharmacyBST)	Recursive Left/Right child nodes	Insert, Search / InOrderTraversal	O(log n) / O(n)
 
 
 📂 Project Structure
 
-إظهار الرمز
+إخفاء الرمز
+ASCII
+SmartHospitalSystem/
+├── Models/                               # Core Domain Entities & Encapsulation
+│   ├── Patient.cs                        # Patient vitals & automated severity calculation
+│   ├── Room.cs                           # Room state & patient assignment
+│   ├── Medicine.cs                       # Pharmacy item entity
+│   └── MedicalAction.cs                  # Clinical log node entity
+│
+├── DataStructures/                       # Custom Data Structures (Zero Built-in Collections)
+│   ├── RoomMatrix.cs                     # 2D Array implementation
+│   ├── Node.cs & TriageQueue.cs          # Priority Queue implementation
+│   ├── PatientNode.cs & PatientList.cs   # Doubly Linked List implementation
+│   ├── ActionStack.cs                    # LIFO Stack implementation
+│   └── PharmacyBST.cs                    # Recursive Binary Search Tree implementation
+│
+└── UI (Partial Forms)/                   # Modular Windows Forms Interface
+    ├── Form1.cs                          # Main shell & sidebar navigation
+    ├── Form1.Rooms.cs                    # Interactive 2D room grid view
+    ├── Form1.Emergency.cs                # Priority triage queue view
+    ├── Form1.Records.cs                  # Bidirectional patient records view
+    ├── Form1.Actions.cs                  # Clinical action history & Undo view
+    └── Form1.Pharmacy.cs                 # Sorted BST pharmacy inventory view
+
 
 🖼️ User Interface Preview
 
 
 1. ICU Rooms Matrix (2D Array)
-
+![ICU Rooms](screenshots/rooms.png)
 
 2. Smart Emergency Triage (Priority Queue)
-
+![Emergency Triage](screenshots/emergency.png)
 
 3. Pharmacy Inventory (Binary Search Tree)
-
+![Pharmacy BST](screenshots/Pharmacy.png)
 
 4. Patient Records (Doubly Linked List)
-
+![Patient Records](screenshots/records.png)
 
 5. Clinical Actions & Undo (Stack)
-
+![Clinical Actions](screenshots/actions.png)
 
 🚀 How to Run
 
