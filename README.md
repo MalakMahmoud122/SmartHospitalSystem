@@ -62,19 +62,19 @@ SmartHospitalSystem/
 
 
 1. ICU Rooms Matrix (2D Array)
-![ICU Rooms](screenshots/rooms.png)
+![ICU Rooms](screenshots/rooms.png.png)
 
 2. Smart Emergency Triage (Priority Queue)
-![Emergency Triage](screenshots/emergency.png)
+![Emergency Triage](screenshots/emergency.png.png)
 
 3. Pharmacy Inventory (Binary Search Tree)
-![Pharmacy BST](screenshots/Pharmacy.png)
+![Pharmacy BST](screenshots/Pharmacy.png.png)
 
 4. Patient Records (Doubly Linked List)
-![Patient Records](screenshots/records.png)
+![Patient Records](screenshots/records.png.png)
 
 5. Clinical Actions & Undo (Stack)
-![Clinical Actions](screenshots/actions.png)
+![Clinical Actions](screenshots/actions.png.png)
 
 🚀 How to Run
 
