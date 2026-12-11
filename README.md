@@ -68,7 +68,7 @@ SmartHospitalSystem/
 ![Emergency Triage](screenshots/emergency.png.png)
 
 3. Pharmacy Inventory (Binary Search Tree)
-![Pharmacy BST](screenshots/Pharmacy.png.png)
+![Pharmacy BST](screenshots/pharmacy.png.png)
 
 4. Patient Records (Doubly Linked List)
 ![Patient Records](screenshots/records.png.png)
