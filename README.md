@@ -15,27 +15,20 @@ The system follows a clean Separation of Concerns architecture (Models, DataStru
 5. Clinical Action Audit & Safety (Stack - LIFO): Logs prescriptions and lab orders in real time, providing an instant O(1) Undo (Pop) mechanism to prevent medication errors.
 6. Pharmacy Inventory Indexing (Binary Search Tree): Organizes medications by unique codes using recursive insertion, O(log n) binary search, and In-Order Traversal for sorted retrieval.
 
-📊 Data Structures & Complexity Analysis
+## 📊 Data Structures & Complexity Analysis
+
+| Module | Data Structure | Underlying Implementation | Key Operations | Time Complexity (Avg / Worst) |
+| :--- | :--- | :--- | :--- | :--- |
+| **ICU Rooms** | `2D Array` (`RoomMatrix`) | Contiguous `Room` grid | `BookRoom`, `ReleaseRoom`, `GetRoom` | **O(1)** / **O(1)** |
+| **Emergency ER** | `Priority Queue` (`TriageQueue`) | Singly-linked sorted nodes | `Enqueue` / `Dequeue`, `Peek` | **O(n)** / **O(1)** |
+| **Patient Records** | `Doubly Linked List` (`PatientList`) | Bidirectional `Next`/`Prev` nodes | `AddLast`, `MoveNext` / `DeleteById` | **O(1)** / **O(n)** |
+| **Clinical Actions** | `Stack` (`ActionStack`) | LIFO pointer-based nodes (`top`) | `Push`, `Pop` (Undo), `Peek` | **O(1)** / **O(1)** |
+| **Pharmacy Stock** | `Binary Search Tree` (`PharmacyBST`) | Recursive `Left`/`Right` child nodes | `Insert`, `Search` / `InOrderTraversal` | **O(log n)** / **O(n)** |
 
 
-Module	Data Structure	Underlying Implementation	Key Operations	Time Complexity (Avg / Worst)
-ICU Rooms
-	2D Array (RoomMatrix)	Contiguous Room grid	BookRoom, ReleaseRoom, GetRoom	O(1) / O(1)
-Emergency ER
-	Priority Queue (TriageQueue)	Singly-linked sorted nodes	Enqueue / Dequeue, Peek	O(n) / O(1)
-Patient Records
-	Doubly Linked List (PatientList)	Bidirectional Next/Prev nodes	AddLast, MoveNext / DeleteById	O(1) / O(n)
-Clinical Actions
-	Stack (ActionStack)	LIFO pointer-based nodes (top)	Push, Pop (Undo), Peek	O(1) / O(1)
-Pharmacy Stock
-	Binary Search Tree (PharmacyBST)	Recursive Left/Right child nodes	Insert, Search / InOrderTraversal	O(log n) / O(n)
+## 📂 Project Structure
 
-
-📂 Project Structure
-
-
-ASCII
-'''text
+```text
 SmartHospitalSystem/
 ├── Models/                               # Core Domain Entities & Encapsulation
 │   ├── Patient.cs                        # Patient vitals & automated severity calculation
@@ -57,7 +50,7 @@ SmartHospitalSystem/
     ├── Form1.Records.cs                  # Bidirectional patient records view
     ├── Form1.Actions.cs                  # Clinical action history & Undo view
     └── Form1.Pharmacy.cs                 # Sorted BST pharmacy inventory view
-'''
+```
 
 🖼️ User Interface Preview
 
