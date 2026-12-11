@@ -1,0 +1,10 @@
+C:\Users\hp\Desktop\SmartHospitalSystem\SmartHospitalSystem\obj\Debug\SmartHospitalSystem.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\SmartHospitalSystem\SmartHospitalSystem\obj\Debug\SmartHospitalSystem.Properties.Resources.resources
+C:\Users\hp\Desktop\SmartHospitalSystem\SmartHospitalSystem\obj\Debug\SmartHospitalSystem.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\SmartHospitalSystem\SmartHospitalSystem\obj\Debug\SmartHospitalSystem.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\SmartHospitalSystem\SmartHospitalSystem\bin\Debug\SmartHospitalSystem.exe.config
+C:\Users\hp\Desktop\SmartHospitalSystem\SmartHospitalSystem\bin\Debug\SmartHospitalSystem.exe
+C:\Users\hp\Desktop\SmartHospitalSystem\SmartHospitalSystem\bin\Debug\SmartHospitalSystem.pdb
+C:\Users\hp\Desktop\SmartHospitalSystem\SmartHospitalSystem\obj\Debug\SmartHospitalSystem.exe
+C:\Users\hp\Desktop\SmartHospitalSystem\SmartHospitalSystem\obj\Debug\SmartHospitalSystem.pdb
+C:\Users\hp\Desktop\SmartHospitalSystem\SmartHospitalSystem\obj\Debug\SmartHospitalSystem.exe.config
