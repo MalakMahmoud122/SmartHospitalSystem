@@ -35,6 +35,7 @@ Pharmacy Stock
 
 
 ASCII
+'''text
 SmartHospitalSystem/
 ├── Models/                               # Core Domain Entities & Encapsulation
 │   ├── Patient.cs                        # Patient vitals & automated severity calculation
@@ -56,7 +57,7 @@ SmartHospitalSystem/
     ├── Form1.Records.cs                  # Bidirectional patient records view
     ├── Form1.Actions.cs                  # Clinical action history & Undo view
     └── Form1.Pharmacy.cs                 # Sorted BST pharmacy inventory view
-
+'''
 
 🖼️ User Interface Preview
 
