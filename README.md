@@ -33,7 +33,7 @@ Pharmacy Stock
 
 📂 Project Structure
 
-إخفاء الرمز
+
 ASCII
 SmartHospitalSystem/
 ├── Models/                               # Core Domain Entities & Encapsulation
@@ -80,7 +80,6 @@ SmartHospitalSystem/
 
 1. Clone this repository:bash
 git clone https://github.com/MalakMahmoud122/SmartHospitalSystem.git
-يُرجى استخدام الرمز البرمجي بحذر.
 2. Open SmartHospitalSystem.sln in Visual Studio 2022 (or newer) with the .NET Desktop Development workload installed.
 3. Press F5 (or click Start) to build and launch the application.
 
